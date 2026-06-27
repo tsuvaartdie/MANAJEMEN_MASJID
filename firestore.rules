@@ -1,0 +1,59 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default-deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper functions
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    // 1. Metadata collection
+    match /metadata/{docId} {
+      allow read, write: if isValidId(docId);
+    }
+
+    // 2. Settings collection
+    match /settings/{mosqueId} {
+      allow read, write: if isValidId(mosqueId);
+    }
+
+    // 3. Users collection
+    match /users/{mosqueId} {
+      allow read, write: if isValidId(mosqueId);
+    }
+
+    // 4. Jamaah collection
+    match /jamaah/{mosqueId} {
+      allow read, write: if isValidId(mosqueId);
+    }
+
+    // 5. Transactions collection
+    match /transactions/{mosqueId} {
+      allow read, write: if isValidId(mosqueId);
+    }
+
+    // 6. Inventory collection
+    match /inventory/{mosqueId} {
+      allow read, write: if isValidId(mosqueId);
+    }
+
+    // 7. Activities collection
+    match /activities/{mosqueId} {
+      allow read, write: if isValidId(mosqueId);
+    }
+
+    // 8. Announcements collection
+    match /announcements/{mosqueId} {
+      allow read, write: if isValidId(mosqueId);
+    }
+
+    // 9. WhatsApp logs collection
+    match /wa_logs/{mosqueId} {
+      allow read, write: if isValidId(mosqueId);
+    }
+  }
+}

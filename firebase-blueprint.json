@@ -1,0 +1,130 @@
+{
+  "entities": {
+    "MosqueList": {
+      "title": "MosqueList",
+      "description": "List of mosques registered in SIMAS",
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array"
+        }
+      },
+      "required": ["items"]
+    },
+    "MosqueSettings": {
+      "title": "MosqueSettings",
+      "description": "Configuration settings for a mosque",
+      "type": "object",
+      "properties": {
+        "mosqueName": { "type": "string" },
+        "address": { "type": "string" },
+        "city": { "type": "string" },
+        "waGatewayKey": { "type": "string" },
+        "autoThankYouTemplate": { "type": "string" },
+        "autoLectureReminderTemplate": { "type": "string" }
+      },
+      "required": ["mosqueName", "address", "city"]
+    },
+    "UserList": {
+      "title": "UserList",
+      "description": "Registered user accounts for the mosque",
+      "type": "object",
+      "properties": {
+        "list": { "type": "array" }
+      },
+      "required": ["list"]
+    },
+    "JamaahList": {
+      "title": "JamaahList",
+      "description": "Registered jamaah directory",
+      "type": "object",
+      "properties": {
+        "list": { "type": "array" }
+      },
+      "required": ["list"]
+    },
+    "TransactionList": {
+      "title": "TransactionList",
+      "description": "Financial ledger transactions",
+      "type": "object",
+      "properties": {
+        "list": { "type": "array" }
+      },
+      "required": ["list"]
+    },
+    "InventoryList": {
+      "title": "InventoryList",
+      "description": "Asset and inventory checklist",
+      "type": "object",
+      "properties": {
+        "list": { "type": "array" }
+      },
+      "required": ["list"]
+    },
+    "ActivityList": {
+      "title": "ActivityList",
+      "description": "Mosque activities and schedule",
+      "type": "object",
+      "properties": {
+        "list": { "type": "array" }
+      },
+      "required": ["list"]
+    },
+    "AnnouncementList": {
+      "title": "AnnouncementList",
+      "description": "Public board announcements",
+      "type": "object",
+      "properties": {
+        "list": { "type": "array" }
+      },
+      "required": ["list"]
+    },
+    "WaLogsList": {
+      "title": "WaLogsList",
+      "description": "WhatsApp dispatch records",
+      "type": "object",
+      "properties": {
+        "list": { "type": "array" }
+      },
+      "required": ["list"]
+    }
+  },
+  "firestore": {
+    "/metadata/mosques_list": {
+      "schema": "MosqueList",
+      "description": "Global list of all mosques"
+    },
+    "/settings/{mosqueId}": {
+      "schema": "MosqueSettings",
+      "description": "Configuration settings per mosque"
+    },
+    "/users/{mosqueId}": {
+      "schema": "UserList",
+      "description": "DKM user accounts per mosque"
+    },
+    "/jamaah/{mosqueId}": {
+      "schema": "JamaahList",
+      "description": "Jamaah directory per mosque"
+    },
+    "/transactions/{mosqueId}": {
+      "schema": "TransactionList",
+      "description": "Transactions per mosque"
+    },
+    "/inventory/{mosqueId}": {
+      "schema": "InventoryList",
+      "description": "Inventory ledger per mosque"
+    },
+    "/activities/{mosqueId}": {
+      "schema": "ActivityList",
+      "description": "Schedule of activities per mosque"
+    },
+    "/announcements/{mosqueId}": {
+      "schema": "AnnouncementList",
+      "description": "Public announcement board per mosque"
+    },
+    "/wa_logs/{mosqueId}": {
+      "schema": "WaLogsList",
+      "description": "WhatsApp API integration dispatch logs"
+    }
+  }
+}

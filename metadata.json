@@ -1,0 +1,6 @@
+{
+  "name": "KDS-SIMAS - Manajemen Masjid",
+  "description": "Sistem Informasi Manajemen Masjid terpadu dengan pengelolaan data jamaah, keuangan lengkap, zakat, inventaris barang, jadwal kegiatan, dashboard analitik real-time, simulasi pembayaran digital, ekspor laporan PDF/Excel, simulasi notifikasi WhatsApp, dan manajemen hak akses pengguna.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

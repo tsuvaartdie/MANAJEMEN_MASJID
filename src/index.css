@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+/* ==========================================
+   GLOBAL DARK THEME (EMERALD NIGHT) OVERRIDES
+   ========================================== */
+
+/* Apply global dark background and text */
+.dark {
+  background-color: #0b110e !important;
+  color: #f3f4f6 !important;
+}
+
+/* Force override background on the main wrapper */
+.dark.min-h-screen,
+.dark .bg-\[\#F4F6F4\],
+.dark .bg-gray-100 {
+  background-color: #0b110e !important;
+}
+
+/* Header, Sidebar and Card backgrounds */
+.dark header,
+.dark .bg-white {
+  background-color: #111a15 !important;
+}
+
+/* Section cards, secondary panels and items background */
+.dark .bg-gray-50,
+.dark .bg-slate-50 {
+  background-color: #18241e !important;
+}
+
+/* Text overrides - Light Mode is usually gray-800, gray-900, slate-800, etc. */
+.dark .text-gray-900,
+.dark .text-gray-800,
+.dark .text-gray-700,
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-slate-700 {
+  color: #f3f4f6 !important;
+}
+
+/* Secondary text */
+.dark .text-gray-600,
+.dark .text-gray-500,
+.dark .text-gray-400,
+.dark .text-slate-600,
+.dark .text-slate-500,
+.dark .text-slate-400 {
+  color: #9ca3af !important;
+}
+
+/* Inputs, Textareas and Dropdowns */
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: #1a2620 !important;
+  color: #f3f4f6 !important;
+  border-color: #243a2c !important;
+}
+
+.dark input:focus,
+.dark textarea:focus,
+.dark select:focus {
+  border-color: #10b981 !important;
+  outline: none;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #6b7280 !important;
+}
+
+/* Borders */
+.dark .border-gray-200,
+.dark .border-gray-100,
+.dark .border-slate-200,
+.dark .border-slate-100,
+.dark .border-gray-300 {
+  border-color: #1f3326 !important;
+}
+
+/* Emerald utility badge / text elements */
+.dark .bg-emerald-50 {
+  background-color: #0c1f14 !important;
+  color: #34d399 !important;
+}
+
+.dark .text-emerald-800,
+.dark .text-emerald-950,
+.dark .text-emerald-700,
+.dark .text-emerald-600 {
+  color: #34d399 !important;
+}
+
+.dark .border-emerald-100,
+.dark .border-emerald-200 {
+  border-color: #1c3d28 !important;
+}
+
+/* Amber utility badge / text elements */
+.dark .bg-amber-50 {
+  background-color: #241a08 !important;
+  color: #fbbf24 !important;
+}
+
+.dark .text-amber-800,
+.dark .text-amber-700,
+.dark .text-amber-600 {
+  color: #fbbf24 !important;
+}
+
+/* Blue utility badge / text elements */
+.dark .bg-blue-50 {
+  background-color: #0a192f !important;
+  color: #60a5fa !important;
+}
+
+.dark .text-blue-800,
+.dark .text-blue-700 {
+  color: #60a5fa !important;
+}
+
+/* DKM Primary Dark Green background overrides to stay rich dark green, but slightly darker */
+.dark .bg-\[\#002B16\] {
+  background-color: #051d10 !important;
+  border-color: #14462c !important;
+}
+
+/* Hover effects */
+.dark .hover\:bg-gray-50:hover,
+.dark .hover\:bg-gray-100:hover,
+.dark .hover\:bg-emerald-50:hover {
+  background-color: #1c2a22 !important;
+}
+
+/* Sidebar Specific text and indicators */
+.dark .bg-[#002B16] * {
+  color: #f3f4f6;
+}
+
+.dark .bg-[#002B16] .text-[#C48F0E] {
+  color: #fbbf24 !important;
+}
+
+/* Recharts labels & tooltips override */
+.dark .recharts-default-tooltip {
+  background-color: #111a15 !important;
+  border-color: #1f3326 !important;
+}
+
+.dark .recharts-tooltip-item {
+  color: #f3f4f6 !important;
+}
+
+.dark .recharts-cartesian-grid-horizontal line,
+.dark .recharts-cartesian-grid-vertical line {
+  stroke: #1f3326 !important;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #print-poster, #print-poster *,
+  #printable-area, #printable-area * {
+    visibility: visible;
+  }
+  #print-poster {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 2cm !important;
+    page-break-inside: avoid;
+  }
+  #printable-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    max-width: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 1.5cm !important;
+    background: white !important;
+    color: black !important;
+  }
+}
+
